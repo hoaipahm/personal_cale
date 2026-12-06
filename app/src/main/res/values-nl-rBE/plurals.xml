@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="saved_events_count">
+        <item quantity="one">%d bewaarde mijlpaal</item>
+        <item quantity="other">%d bewaarde mijlpalen</item>
+    </plurals>
+    <plurals name="days_remaining">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagen</item>
+    </plurals>
+</resources>
