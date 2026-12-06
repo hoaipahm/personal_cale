@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="saved_events_count">
+        <item quantity="one">%d événement enregistré</item>
+        <item quantity="other">%d événements enregistrés</item>
+    </plurals>
+    <plurals name="days_remaining">
+        <item quantity="one">%d jour</item>
+        <item quantity="other">%d jours</item>
+    </plurals>
+</resources>
