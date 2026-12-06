@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="saved_events_count">
+        <item quantity="other">%d 件の記念日を保存</item>
+    </plurals>
+    <plurals name="days_remaining">
+        <item quantity="other">%d 日</item>
+    </plurals>
+</resources>
