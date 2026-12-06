@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mốc</string>
+
+    <!-- Top-level 5-tab navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_world">World</string>
+    <string name="nav_more">More</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- More Hub Modules -->
+    <string name="more_title">More Spaces &amp; Tools</string>
+    <string name="more_subtitle">Everything from Mốc personal edition, unified in print.</string>
+    <string name="mod_countdowns">Countdowns</string>
+    <string name="mod_countdowns_desc">Two-way day &amp; milestone counters</string>
+    <string name="mod_habits">Habits</string>
+    <string name="mod_habits_desc">Red rubber-stamp monthly check sheet</string>
+    <string name="mod_focus">Focus</string>
+    <string name="mod_focus_desc">Hourglass &amp; stamp-style focus timer</string>
+    <string name="mod_notes">Notes</string>
+    <string name="mod_notes_desc">Notes attached to each tear-off day</string>
+    <string name="mod_tools">Date Tools</string>
+    <string name="mod_tools_desc">Solar ↔ Lunar, day math, zodiac &amp; time zones</string>
+    <string name="mod_letters">Letters to the Future</string>
+    <string name="mod_letters_desc">Sealed envelopes opened on a future date</string>
+    <string name="mod_compare">Compare Countries</string>
+    <string name="mod_compare_desc">Side-by-side holidays &amp; local times</string>
+    <string name="mod_soundscape">Soundscape</string>
+    <string name="mod_soundscape_desc">Ambient soundscape controls</string>
+    <string name="mod_backup">Backup &amp; Export</string>
+    <string name="mod_backup_desc">JSON, CSV, .ics &amp; cloud restore</string>
+    <string name="mod_settings">Settings</string>
+    <string name="mod_settings_desc">Language, notifications, theme, email &amp; health</string>
+    <string name="phase_badge_active">READY</string>
+    <string name="phase_badge_upcoming">PHASE %1$d</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Mốc Reminders</string>
+    <string name="notification_channel_desc">Anniversary, birthday, and holiday reminders from your tear-off calendar</string>
+    <string name="notif_action_done">Done</string>
+    <string name="notif_action_snooze">Snooze</string>
+    <string name="notif_action_open">Open note</string>
+
+    <!-- Tear-Off Sheet -->
+    <string name="sheet_stamp_today">TODAY</string>
+    <string name="sheet_stamp_holiday">HOLIDAY</string>
+    <string name="sheet_stamp_lunar_first">LUNAR 1ST</string>
+    <string name="sheet_stamp_full_moon">FULL MOON</string>
+    <string name="sheet_label_sunrise">SUN+</string>
+    <string name="sheet_label_sunset">SUN-</string>
+    <string name="sheet_label_day_len">LEN</string>
+    <string name="sheet_label_lunar">LUN</string>
+    <string name="sheet_label_week">WK</string>
+    <string name="sheet_label_days_left">LEFT</string>
+    <string name="sheet_btn_prev">Prev</string>
+    <string name="sheet_btn_today">Today</string>
+    <string name="sheet_btn_tear">Tear</string>
+    <string name="sheet_a11y_announce">%1$s, %2$s, %3$s</string>
+    <string name="sheet_a11y_swipe_hint">Calendar sheet for %1$s. Swipe up or press Tear to flip to the next day.</string>
+    <string name="lunar_tradition_label">Lunar calendar (UTC+7)</string>
+    <!-- REVIEW: Lunar UTC+7 vs UTC+8 cultural tooltip explanation -->
+    <string name="lunar_tradition_tooltip">Calculated with Hanoi standard time (UTC+7). Chinese traditional calendars use UTC+8, so rare new moons near midnight may differ by 1 day.</string>
+
+    <!-- Today Screen Cards -->
+    <string name="today_happening_title">Happening Today</string>
+    <string name="today_stamp_on_day">ON THE DAY</string>
+    <string name="today_next_anniversary">Next Anniversary</string>
+    <string name="today_no_milestone">No upcoming milestone pinned</string>
+    <string name="today_no_milestone_sub">Add a Gregorian or Lunar anniversary date.</string>
+    <string name="today_btn_add">+ Add</string>
+    <string name="today_countdown_today">TODAY</string>
+    <string name="today_countdown_days_left">DAYS LEFT</string>
+    <string name="today_quick_add">Quick Add</string>
+    <string name="today_quick_add_sub">Solar &amp; Lunar · Multi-reminder</string>
+    <string name="today_world_clock">World Snapshot</string>
+    <string name="today_good_time_hint">Local time: %1$s</string>
+    <string name="today_daily_digest">Daily Page Note</string>
+    <string name="today_solar_term_prefix">Solar term:</string>
+    <string name="today_moon_phase_prefix">Moon phase:</string>
+    <string name="today_on_this_day">On This Day</string>
+    <string name="today_on_this_day_empty">Tear off days or add milestones to build memories here.</string>
+    <string name="today_upcoming_section">Upcoming Events</string>
+    <string name="today_view_all_events">View all events</string>
+    <string name="today_world_mode_badge">WORLD MODE</string>
+    <string name="today_world_exit">Exit</string>
+
+    <!-- Daily Quotes (sample curated offline set) -->
+    <string name="daily_quote_1">Every small day kept on paper becomes a milestone worth remembering.</string>
+    <string name="daily_quote_2">Time moves gently when you pause to tear a fresh page.</string>
+    <string name="daily_quote_3">Remember the people who shaped your calendar, not just the errands.</string>
+    <string name="daily_quote_4">From one autumn moon to the next, small rituals hold a family together.</string>
+
+    <!-- Moon Phases -->
+    <string name="moon_new">New Moon</string>
+    <string name="moon_waxing_crescent">Waxing Crescent</string>
+    <string name="moon_first_quarter">First Quarter</string>
+    <string name="moon_waxing_gibbous">Waxing Gibbous</string>
+    <string name="moon_full">Full Moon</string>
+    <string name="moon_waning_gibbous">Waning Gibbous</string>
+    <string name="moon_last_quarter">Last Quarter</string>
+    <string name="moon_waning_crescent">Waning Crescent</string>
+
+    <!-- Event Tags -->
+    <string name="tag_anniversary">Anniversary</string>
+    <string name="tag_birthday">Birthday</string>
+    <!-- REVIEW: Vietnamese cultural term "ngày giỗ" -->
+    <string name="tag_memorial">Lunar Memorial</string>
+    <string name="tag_wedding">Wedding</string>
+    <string name="tag_milestone">Milestone</string>
+    <string name="tag_personal">Personal</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Mốc Settings</string>
+    <string name="settings_sec_lang_theme">Language &amp; Theme</string>
+    <string name="settings_language_label">App Language</string>
+    <string name="settings_language_active">ACTIVE</string>
+    <string name="settings_theme_label">Paper Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Cream</string>
+    <string name="settings_theme_dark">Aged Dark</string>
+    <string name="settings_sec_sound_motion">Sound, Typography &amp; Motion</string>
+    <string name="settings_sound_title">Paper Tear Sound Effect</string>
+    <string name="settings_sound_desc">Play crisp paper rip audio when tearing a sheet</string>
+    <string name="settings_sound_preview">Preview Paper Tear Sound</string>
+    <string name="settings_reduce_motion_title">Reduce Motion (Simple Cut)</string>
+    <string name="settings_reduce_motion_desc">Replace tear-off physics with an instant cut</string>
+    <string name="settings_cjk_numerals_title">CJK Numerals on Tear Sheet</string>
+    <string name="settings_cjk_numerals_desc">Use traditional numerals on the big day number in Chinese/Japanese</string>
+    <string name="settings_daily_content_title">Show Daily Quote &amp; Moon Phase</string>
+    <string name="settings_daily_content_desc">Display seasonal solar-term notes and moon phase on Today</string>
+    <string name="settings_lunar_tooltip_title">Show Lunar Tradition Info</string>
+    <string name="settings_lunar_tooltip_desc">Explain UTC+7 vs UTC+8 lunar calculation on Today</string>
+    <string name="settings_sec_notifications">Push Reminders</string>
+    <string name="settings_notif_time">Daily Reminder Time</string>
+    <string name="settings_hour_minus">-1 Hr</string>
+    <string name="settings_hour_plus">+1 Hr</string>
+    <string name="settings_min_plus">+15m</string>
+    <string name="settings_exact_alarm_status">Exact Alarm Status</string>
+    <string name="settings_status_ready">READY</string>
+    <string name="settings_status_needs_perm">NEEDS PERM</string>
+    <string name="settings_btn_notif_perm">Notif Permission</string>
+    <string name="settings_btn_exact_alarm">Allow Exact Alarm</string>
+    <string name="settings_sec_email">Gmail Email Reminders</string>
+    <string name="settings_email_sync_enable">Enable Cloud Email Sync</string>
+    <string name="settings_email_label">Destination Gmail Address(es)</string>
+    <string name="settings_backend_url_label">Firebase Cloud Functions URL</string>
+    <string name="settings_btn_sync_test">Sync Now &amp; Send Test Email</string>
+    <string name="settings_sync_missing">Enter both Gmail address and Cloud Functions URL first.</string>
+    <string name="settings_sync_result">Synced %1$d event(s) · Test email: %2$s</string>
+    <string name="settings_sync_sent">SENT</string>
+    <string name="settings_sync_check_url">CHECK URL</string>
+    <string name="settings_sec_country_week">Default Country &amp; Week</string>
+    <string name="settings_home_country">Home Country: %1$s</string>
+    <string name="settings_week_start">Week Start Day</string>
+    <string name="settings_week_auto">Auto</string>
+    <string name="settings_week_mon">Mon</string>
+    <string name="settings_week_sun">Sun</string>
+    <string name="settings_week_sat">Sat</string>
+
+    <!-- Phase 2-5 Preview Notice inside More -->
+    <string name="more_coming_title">Scheduled in Phase %1$d</string>
+    <string name="more_coming_body">This module slot is preserved from Mốc v1.1 and ready for its dedicated Neo-Brutalist upgrade phase.</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="world_compare_shortcut">Compare Countries</string>
+
+    <!-- Phase 2-5 Expanded Features & UI Strings -->
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="settings_auspicious_title">Show Auspicious Hours (Hoàng Đạo)</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="settings_auspicious_desc">Optional cultural notes in Day Details only</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="settings_secondary_cal_label">Secondary Traditional Calendar</string>
+    <string name="sec_cal_none">Auto</string>
+    <string name="sec_cal_hijri">Hijri</string>
+    <string name="sec_cal_hebrew">Hebrew</string>
+    <string name="sec_cal_chinese">Chinese</string>
+    <string name="sec_cal_japanese">Japanese</string>
+    <string name="sec_cal_thai">Thai BE</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="cal_hoang_dao_good">Hoàng Đạo Day · Auspicious hours (cultural note)</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="cal_hoang_dao_normal">Good Hours · Zodiac time chart (cultural note)</string>
+    <string name="event_form_title">RECORD EVENT</string>
+    <string name="event_type_label">Event Template</string>
+    <string name="event_type_birthday">Birthday</string>
+    <string name="event_type_wedding">Wedding</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="event_type_lunar_memorial">Lunar Memorial</string>
+    <string name="event_type_dating">Dating</string>
+    <string name="event_type_retirement">Retirement</string>
+    <string name="event_type_contract">Contract</string>
+    <string name="event_type_debt">Payment</string>
+    <string name="event_type_graduation">Graduation</string>
+    <string name="event_type_custom">Custom</string>
+    <string name="repeat_once">Once</string>
+    <string name="repeat_monthly">Monthly</string>
+    <string name="repeat_yearly">Yearly</string>
+    <string name="repeat_custom">Custom</string>
+    <string name="event_cal_solar">Solar</string>
+    <string name="event_cal_lunar">Lunar (VN)</string>
+    <string name="event_day_label">D</string>
+    <string name="event_month_label">M</string>
+    <string name="event_year_label">Y</string>
+    <string name="event_custom_days_hint">Repeat every N days</string>
+    <string name="event_multi_reminders">Reminder Offsets</string>
+    <string name="event_rem_1mo">1 month</string>
+    <string name="event_rem_1wk">1 week</string>
+    <string name="event_rem_1d">1 day</string>
+    <string name="event_custom_hh">Custom HH</string>
+    <string name="event_custom_mm">Custom MM</string>
+    <string name="event_custom_motif">Linocut Motif</string>
+    <string name="event_gift_tracker">Gift Log</string>
+    <string name="event_gift_hint">Gift</string>
+    <string name="event_place_hint">Place</string>
+    <string name="event_recipients_label">Email Recipients</string>
+    <string name="event_attach_photo">+ Photo</string>
+    <string name="event_attachments_count">%1$d attachment(s)</string>
+    <string name="event_stamp_save">STAMP &amp; SAVE</string>
+    <string name="event_err_invalid_input">Invalid title or date (1900–2100)</string>
+    <string name="events_undo_delete">UNDO</string>
+    <string name="events_search_hint">Search anniversaries, gifts, notes...</string>
+    <string name="events_filter_all">ALL</string>
+    <string name="events_filter_upcoming">UPCOMING</string>
+    <string name="events_filter_past">PAST</string>
+    <string name="events_month_all">M: ALL</string>
+    <string name="events_all_types">ALL TYPES</string>
+    <string name="event_badge_lunar">LUNAR</string>
+    <string name="event_badge_solar">SOLAR</string>
+    <string name="events_gifts_logged">Gifts logged: %1$d</string>
+    <string name="cal_tap_switch_world">Tap to switch World Country</string>
+    <string name="cal_mode_day">Day</string>
+    <string name="cal_mode_month">Month</string>
+    <string name="cal_mode_year">Year</string>
+    <string name="cal_month_header">%1$s · %2$d</string>
+    <string name="cal_btn_add_event">Event</string>
+    <string name="cal_year_header">YEAR %1$d</string>
+    <string name="cal_month_days">%1$d days</string>
+    <string name="cal_month_holidays">%1$d HOL</string>
+    <string name="cal_jump_title">JUMP TO YEAR &amp; MONTH</string>
+    <string name="cal_jump_month_chip">M%1$d</string>
+    <string name="cal_cancel">Cancel</string>
+    <string name="cal_go">Go</string>
+    <string name="world_title">WORLD CALENDARS</string>
+    <string name="world_subtitle">Search any country to switch public holidays, weekend rules, and sun times.</string>
+    <string name="world_search_hint">Search country (UK, France, USA, Japan...)</string>
+    <string name="world_week_info">Week starts: %1$s · Weekend: %2$s</string>
+    <string name="world_good_call_yes">Good time to call</string>
+    <string name="world_good_call_late">Quiet / late hours</string>
+    <string name="world_bridge_label">Long Weekend Bridge</string>
+    <string name="world_open_country">Open %1$s Calendar</string>
+    <string name="world_holidays_header">%1$s HOLIDAYS · %2$d</string>
+    <string name="world_loading">Loading...</string>
+    <string name="world_offline">Offline / local cache</string>
+    <string name="world_empty_holidays">No holidays cached yet for %1$s in %2$d.</string>
+    <string name="world_filter_all">ALL</string>
+    <string name="world_filter_public">PUBLIC</string>
+    <string name="world_filter_observance">OBSERV.</string>
+    <string name="world_tag_public">PUBLIC</string>
+    <string name="world_tag_bank">BANK</string>
+    <string name="world_tag_lunar">LUNAR</string>
+    <string name="world_tag_observance">OBSERVANCE</string>
+    <string name="health_title">Reminder Health Check</string>
+    <string name="health_subtitle">Ensure alarms and emails survive battery optimization and reboots.</string>
+    <string name="health_battery_unrestricted">Unrestricted Battery Exemption</string>
+    <string name="health_recheck">Re-check</string>
+    <string name="health_oem_guide_title">Device Guide: %1$s</string>
+    <string name="health_oem_guide_body">On %1$s devices, enable Auto-Start and set Battery usage to Unrestricted so scheduled alarms fire reliably.</string>
+    <string name="health_btn_whitelist_battery">Ignore Battery Optimization</string>
+    <string name="health_btn_oem_autostart">Open Auto-Start Settings</string>
+    <string name="health_fallback_title">Email Fallback Channel</string>
+    <string name="health_fallback_hours">Send fallback email if push is not dismissed within %1$d hour(s).</string>
+    <string name="health_btn_test_push">Test Local Push Now</string>
+    <string name="health_btn_test_email">Test Cloud Email</string>
+    <string name="health_test_notif_title">Mốc Health Check OK</string>
+    <string name="health_test_notif_body">Exact alarm &amp; tear-off notification channel ready.</string>
+    <string name="lock_title">Unlock Mốc</string>
+    <string name="lock_enter_pin">Enter PIN</string>
+    <string name="lock_wrong_pin">Incorrect PIN</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_biometric">Use Biometrics</string>
+    <string name="lock_enable_label">Require PIN / Biometric Lock</string>
+    <string name="lock_set_pin_hint">New 4-8 digit PIN</string>
+    <string name="counters_empty">Add a personal day counter: Days Together, Retirement, Wedding, Trip...</string>
+    <string name="counters_up">SINCE</string>
+    <string name="counters_down">TO GO</string>
+    <string name="counters_milestone_hit">TODAY IS DAY %1$d!</string>
+    <string name="counters_next_milestone">Next round milestone: Day %1$d (in %2$d days)</string>
+    <string name="counters_pin_widget">Pin to Widget</string>
+    <string name="counters_title_hint">Title</string>
+    <string name="counters_milestones_hint">Milestones (comma separated)</string>
+    <string name="compare_include_home">Pin Home Country</string>
+    <string name="compare_save_preset">Save Group</string>
+    <string name="compare_only_notable">Show Holidays &amp; Weekends Only</string>
+    <string name="compare_all_off">ALL OFF</string>
+    <string name="compare_differ">DIFF</string>
+    <string name="compare_status_off">OFF</string>
+    <string name="compare_status_work">WORK</string>
+    <string name="tools_converter_title">Solar ↔ Lunar Converter</string>
+    <string name="tools_lunar_to_solar">Lunar → Solar</string>
+    <string name="tools_solar_to_lunar">Solar → Lunar</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="tools_leap_month">Leap Month</string>
+    <string name="tools_math_title">Date Math &amp; Span</string>
+    <string name="tools_date_a">Start Date (YYYY-MM-DD)</string>
+    <string name="tools_date_b">End Date (YYYY-MM-DD)</string>
+    <string name="tools_diff_result">Difference</string>
+    <string name="tools_diff_value">%1$d d (%2$dw %3$dd)</string>
+    <string name="tools_offset_days">Add / Subtract Days (+/-)</string>
+    <string name="tools_add_result">Result</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="tools_birth_title">Birthdate Zodiac &amp; Element</string>
+    <string name="tools_birth_summary">Age: %1$d · %2$s · %3$s · %4$s</string>
+    <string name="tools_tz_title">World Time Zone Converter</string>
+    <string name="tools_hour_hint">Hour (0–23)</string>
+    <string name="tools_invalid_date">Invalid date</string>
+    <string name="letters_empty">Write a sealed letter to open on a future anniversary or birthday.</string>
+    <string name="letters_open_on">Open on</string>
+    <string name="letters_opened">OPENED</string>
+    <string name="letters_sealed">SEALED</string>
+    <string name="letters_ready_to_open">Ready to unseal today!</string>
+    <string name="letters_locked_until">Sealed until %1$s</string>
+    <string name="letters_btn_unseal">Unseal Wax Stamp</string>
+    <string name="letters_recipient_hint">Recipient</string>
+    <string name="letters_body_hint">Letter message...</string>
+    <string name="letters_seal_btn">SEAL LETTER</string>
+    <string name="habits_new_hint">New daily habit</string>
+    <string name="focus_running">FOCUSING</string>
+    <string name="focus_ready">READY</string>
+    <string name="focus_start">START</string>
+    <string name="focus_pause">PAUSE</string>
+    <string name="focus_reset">Reset</string>
+    <string name="notes_editor_hint">Write a note...</string>
+    <string name="notes_link_hint">Optional link (https://...)</string>
+    <string name="notes_record_voice">Record Voice</string>
+    <string name="notes_stop_voice">Stop Recording</string>
+    <string name="notes_play_voice">Play Voice</string>
+    <string name="notes_save_btn">SAVE TO PAGE</string>
+    <string name="notes_archive_title">Saved Daily Notes</string>
+    <string name="soundscape_volume">Volume: %1$d%%</string>
+    <string name="soundscape_off">Silent (Off)</string>
+    <string name="soundscape_rain">Rain on Paper Window</string>
+    <string name="soundscape_typewriter">Vintage Typewriter Desk</string>
+    <string name="soundscape_vinyl">Warm Vinyl Crackle</string>
+    <string name="soundscape_crickets">Summer Night Crickets</string>
+    <string name="backup_export_sec">Export &amp; Encrypted Backup</string>
+    <string name="backup_passphrase_hint">Optional AES-256 passphrase</string>
+    <string name="backup_restore_json">Restore JSON</string>
+    <string name="backup_import_ics">Import .ics</string>
+    <string name="backup_bulk_import_sec">Bulk Import Milestones</string>
+    <string name="backup_import_contacts">Contacts</string>
+    <string name="backup_import_gcal">Device Cal</string>
+    <string name="backup_paste_hint">Paste notes or birthday list (e.g. 15/08 Mom Birthday)</string>
+    <string name="backup_paste_btn">Auto-Detect &amp; Import Text</string>
+    <string name="backup_status_exported">Exported (%1$s) OK</string>
+    <string name="backup_status_restored">Restored %1$d item(s)</string>
+    <string name="backup_status_imported">Imported %1$d event(s)</string>
+    <string name="backup_status_pin_saved">App Lock PIN saved</string>
+    <string name="backup_status_failed">Failed: %1$s</string>
+</resources>
