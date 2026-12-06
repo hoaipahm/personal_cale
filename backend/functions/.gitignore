@@ -1,0 +1,7 @@
+lib/
+node_modules/
+local_outbox/
+local_db.json
+.env
+.env.*
+!.env.example
