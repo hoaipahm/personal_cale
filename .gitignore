@@ -1,0 +1,33 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+**/build/
+capture/
+
+# Local SDK & IDE settings
+local.properties
+.idea/
+*.iml
+.vscode/
+
+# Release signing credentials (NEVER commit to Git)
+signing/
+*.jks
+*.keystore
+keystore.properties
+
+# Backend secrets & local emulator state
+backend/functions/.env
+backend/functions/.env.*
+!backend/functions/.env.example
+backend/functions/lib/
+backend/functions/node_modules/
+backend/functions/local_db.json
+backend/functions/local_outbox/
+backend/firebase-debug.log
+backend/.firebase/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
