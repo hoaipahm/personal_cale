@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hard offset shadow -->
+    <path
+        android:fillColor="#1E2A2B"
+        android:pathData="M31,26 L81,26 L81,86 L31,86 Z" />
+    <!-- Paper sheet -->
+    <path
+        android:fillColor="#E8D5A3"
+        android:strokeColor="#1E2A2B"
+        android:strokeWidth="3"
+        android:pathData="M27,22 L77,22 L77,82 L27,82 Z" />
+    <!-- Teal hanging bar -->
+    <path
+        android:fillColor="#3E6B6C"
+        android:strokeColor="#1E2A2B"
+        android:strokeWidth="2.5"
+        android:pathData="M25,18 L79,18 L79,28 L25,28 Z" />
+    <!-- Two grommet holes -->
+    <path
+        android:fillColor="#EFE2C6"
+        android:pathData="M39,23 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#EFE2C6"
+        android:pathData="M65,23 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Red-orange linocut block -->
+    <path
+        android:fillColor="#D8452B"
+        android:pathData="M33,33 L71,33 L71,52 L33,52 Z" />
+    <!-- Bold ink M / numeral glyph -->
+    <path
+        android:fillColor="#1E2A2B"
+        android:pathData="M39,74 L39,57 L45,57 L52,67 L59,57 L65,57 L65,74 L60,74 L60,64 L53,73 L51,73 L44,64 L44,74 Z" />
+</vector>
