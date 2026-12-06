@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mốc</string>
+
+    <!-- Top-level 5-tab navigation -->
+    <string name="nav_today">Hôm nay</string>
+    <string name="nav_calendar">Lịch</string>
+    <string name="nav_events">Sự kiện</string>
+    <string name="nav_world">Thế giới</string>
+    <string name="nav_more">Thêm</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <!-- More Hub Modules -->
+    <string name="more_title">Không gian &amp; Công cụ</string>
+    <string name="more_subtitle">Giữ nguyên các công cụ từ Mốc bản cá nhân, đồng bộ phong cách giấy in.</string>
+    <string name="mod_countdowns">Đếm ngày</string>
+    <string name="mod_countdowns_desc">Bộ đếm xuôi và ngược hai chiều</string>
+    <string name="mod_habits">Thói quen</string>
+    <string name="mod_habits_desc">Bảng giấy đóng dấu đỏ mỗi ngày</string>
+    <string name="mod_focus">Tập trung</string>
+    <string name="mod_focus_desc">Đồng hồ cát và con dấu tập trung</string>
+    <string name="mod_notes">Ghi chú</string>
+    <string name="mod_notes_desc">Ghi chú gắn theo từng tờ lịch ngày</string>
+    <string name="mod_tools">Công cụ ngày</string>
+    <string name="mod_tools_desc">Đổi Âm ↔ Dương, tính ngày, mệnh &amp; múi giờ</string>
+    <string name="mod_letters">Thư gửi tương lai</string>
+    <string name="mod_letters_desc">Phong thư niêm phong mở đúng ngày hẹn</string>
+    <string name="mod_compare">So sánh quốc gia</string>
+    <string name="mod_compare_desc">Đối chiếu ngày lễ &amp; giờ địa phương 2–3 nước</string>
+    <string name="mod_soundscape">Âm nền</string>
+    <string name="mod_soundscape_desc">Điều chỉnh âm thanh thư giãn</string>
+    <string name="mod_backup">Sao lưu &amp; Xuất</string>
+    <string name="mod_backup_desc">Xuất JSON, CSV, .ics &amp; khôi phục đám mây</string>
+    <string name="mod_settings">Cài đặt</string>
+    <string name="mod_settings_desc">Ngôn ngữ, thông báo, giao diện &amp; Gmail</string>
+    <string name="phase_badge_active">SẴN SÀNG</string>
+    <string name="phase_badge_upcoming">GIAI ĐOẠN %1$d</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Nhắc nhở Mốc</string>
+    <string name="notification_channel_desc">Nhắc nhở ngày kỷ niệm, sinh nhật và ngày lễ từ lịch xé Mốc</string>
+    <string name="notif_action_done">Xong</string>
+    <string name="notif_action_snooze">Báo lại</string>
+    <string name="notif_action_open">Mở ghi chú</string>
+
+    <!-- Tear-Off Sheet -->
+    <string name="sheet_stamp_today">HÔM NAY</string>
+    <string name="sheet_stamp_holiday">NGÀY LỄ</string>
+    <string name="sheet_stamp_lunar_first">MÙNG 1</string>
+    <string name="sheet_stamp_full_moon">RẰM 15</string>
+    <string name="sheet_label_sunrise">MỌC</string>
+    <string name="sheet_label_sunset">LẶN</string>
+    <string name="sheet_label_day_len">DÀI</string>
+    <string name="sheet_label_lunar">ÂM</string>
+    <string name="sheet_label_week">TUẦN</string>
+    <string name="sheet_label_days_left">CÒN</string>
+    <string name="sheet_btn_prev">Hôm qua</string>
+    <string name="sheet_btn_today">Hôm nay</string>
+    <string name="sheet_btn_tear">Xé tờ</string>
+    <string name="sheet_a11y_announce">%1$s, %2$s, %3$s</string>
+    <string name="sheet_a11y_swipe_hint">Tờ lịch ngày %1$s. Vuốt lên hoặc nhấn Xé tờ để sang ngày tiếp theo.</string>
+    <string name="lunar_tradition_label">Âm lịch Việt Nam (UTC+7)</string>
+    <!-- REVIEW: Lunar UTC+7 vs UTC+8 cultural tooltip explanation -->
+    <string name="lunar_tradition_tooltip">Tính theo giờ chuẩn Hà Nội (UTC+7). Lịch truyền thống Trung Quốc dùng UTC+8 nên đôi khi ngày sóc gần nửa đêm có thể lệch 1 ngày.</string>
+
+    <!-- Today Screen Cards -->
+    <string name="today_happening_title">Sự kiện hôm nay</string>
+    <string name="today_stamp_on_day">ĐẾN HẸN</string>
+    <string name="today_next_anniversary">Đếm ngược cột mốc</string>
+    <string name="today_no_milestone">Chưa có cột mốc nào</string>
+    <string name="today_no_milestone_sub">Tạo ngày kỷ niệm theo Dương lịch hoặc Âm lịch.</string>
+    <string name="today_btn_add">+ Tạo</string>
+    <string name="today_countdown_today">HÔM NAY</string>
+    <string name="today_countdown_days_left">NGÀY NỮA</string>
+    <string name="today_quick_add">Thêm nhanh</string>
+    <string name="today_quick_add_sub">Dương &amp; Âm lịch · Nhiều mốc nhắc</string>
+    <string name="today_world_clock">Giờ quốc gia</string>
+    <string name="today_good_time_hint">Giờ tại đây: %1$s</string>
+    <string name="today_daily_digest">Ghi chú tờ lịch</string>
+    <string name="today_solar_term_prefix">Tiết khí:</string>
+    <string name="today_moon_phase_prefix">Pha trăng:</string>
+    <string name="today_on_this_day">Ngày này năm xưa</string>
+    <string name="today_on_this_day_empty">Xé lịch mỗi ngày hoặc thêm sự kiện để lưu ký ức tại đây.</string>
+    <string name="today_upcoming_section">Sắp diễn ra</string>
+    <string name="today_view_all_events">Xem tất cả sự kiện</string>
+    <string name="today_world_mode_badge">CHẾ ĐỘ QUỐC GIA</string>
+    <string name="today_world_exit">Thoát</string>
+
+    <!-- Daily Quotes -->
+    <string name="daily_quote_1">Mỗi ngày nhỏ được giữ trên trang giấy đều trở thành một cột mốc đáng nhớ.</string>
+    <string name="daily_quote_2">Thời gian trôi dịu lại khi bạn dừng một nhịp để xé tờ lịch mới.</string>
+    <string name="daily_quote_3">Hãy nhớ những người làm nên lịch của bạn, không chỉ những việc cần làm.</string>
+    <string name="daily_quote_4">Từ trăng thu này sang trăng thu khác, những nếp nhỏ giữ gia đình gần nhau.</string>
+
+    <!-- Moon Phases -->
+    <string name="moon_new">Trăng non (Sóc)</string>
+    <string name="moon_waxing_crescent">Trăng lưỡi liềm đầu tháng</string>
+    <string name="moon_first_quarter">Thượng huyền</string>
+    <string name="moon_waxing_gibbous">Trăng khuyết đầu tháng</string>
+    <string name="moon_full">Trăng tròn (Vọng)</string>
+    <string name="moon_waning_gibbous">Trăng khuyết cuối tháng</string>
+    <string name="moon_last_quarter">Hạ huyền</string>
+    <string name="moon_waning_crescent">Trăng tàn</string>
+
+    <!-- Event Tags -->
+    <string name="tag_anniversary">Kỷ niệm</string>
+    <string name="tag_birthday">Sinh nhật</string>
+    <!-- REVIEW: Vietnamese cultural term "ngày giỗ" -->
+    <string name="tag_memorial">Ngày giỗ</string>
+    <string name="tag_wedding">Ngày cưới</string>
+    <string name="tag_milestone">Cột mốc</string>
+    <string name="tag_personal">Cá nhân</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Cài đặt Mốc</string>
+    <string name="settings_sec_lang_theme">Ngôn ngữ &amp; Giao diện</string>
+    <string name="settings_language_label">Ngôn ngữ ứng dụng</string>
+    <string name="settings_language_active">ĐANG DÙNG</string>
+    <string name="settings_theme_label">Màu giấy</string>
+    <string name="settings_theme_system">Hệ thống</string>
+    <string name="settings_theme_light">Giấy kem</string>
+    <string name="settings_theme_dark">Giấy tối</string>
+    <string name="settings_sec_sound_motion">Âm thanh, Chữ in &amp; Chuyển động</string>
+    <string name="settings_sound_title">Âm thanh xé giấy lịch</string>
+    <string name="settings_sound_desc">Phát tiếng xé giấy khi kéo tờ lịch</string>
+    <string name="settings_sound_preview">Nghe thử tiếng xé giấy</string>
+    <string name="settings_reduce_motion_title">Giảm chuyển động (Cắt nhanh)</string>
+    <string name="settings_reduce_motion_desc">Thay hiệu ứng xé rơi bằng chuyển cắt tức thì</string>
+    <string name="settings_cjk_numerals_title">Chữ số Hán / Nhật trên tờ lịch</string>
+    <string name="settings_cjk_numerals_desc">Hiển thị chữ số truyền thống ở số ngày lớn khi dùng tiếng Trung/Nhật</string>
+    <string name="settings_daily_content_title">Hiện câu nói &amp; pha trăng</string>
+    <string name="settings_daily_content_desc">Hiển thị tiết khí theo mùa và pha trăng ở trang Hôm nay</string>
+    <string name="settings_lunar_tooltip_title">Hiện chú thích lịch Âm (UTC+7)</string>
+    <string name="settings_lunar_tooltip_desc">Giải thích khác biệt giờ Hà Nội (+7) và Bắc Kinh (+8)</string>
+    <string name="settings_sec_notifications">Thông báo nhắc nhở</string>
+    <string name="settings_notif_time">Giờ nhắc hàng ngày</string>
+    <string name="settings_hour_minus">-1 Giờ</string>
+    <string name="settings_hour_plus">+1 Giờ</string>
+    <string name="settings_min_plus">+15p</string>
+    <string name="settings_exact_alarm_status">Báo thức chính xác</string>
+    <string name="settings_status_ready">SẴN SÀNG</string>
+    <string name="settings_status_needs_perm">CẦN QUYỀN</string>
+    <string name="settings_btn_notif_perm">Quyền thông báo</string>
+    <string name="settings_btn_exact_alarm">Bật báo thức chính xác</string>
+    <string name="settings_sec_email">Nhắc nhở qua Gmail (Cloud)</string>
+    <string name="settings_email_sync_enable">Đồng bộ gửi Email tự động</string>
+    <string name="settings_email_label">Địa chỉ Gmail nhận nhắc nhở</string>
+    <string name="settings_backend_url_label">URL Cloud Functions Backend</string>
+    <string name="settings_btn_sync_test">Đồng bộ &amp; Gửi Email thử</string>
+    <string name="settings_sync_missing">Vui lòng nhập Gmail và URL Cloud Functions trước.</string>
+    <string name="settings_sync_result">Đã đồng bộ %1$d sự kiện · Email thử: %2$s</string>
+    <string name="settings_sync_sent">ĐÃ GỬI</string>
+    <string name="settings_sync_check_url">KIỂM TRA URL</string>
+    <string name="settings_sec_country_week">Quốc gia &amp; Tuần mặc định</string>
+    <string name="settings_home_country">Quốc gia mặc định: %1$s</string>
+    <string name="settings_week_start">Ngày bắt đầu tuần</string>
+    <string name="settings_week_auto">Theo QG</string>
+    <string name="settings_week_mon">T2</string>
+    <string name="settings_week_sun">CN</string>
+    <string name="settings_week_sat">T7</string>
+
+    <!-- Phase 2-5 Preview Notice inside More -->
+    <string name="more_coming_title">Dự kiến ở Giai đoạn %1$d</string>
+    <string name="more_coming_body">Không gian mô-đun này được giữ từ Mốc v1.1 và sẵn sàng nâng cấp giao diện giấy in ở giai đoạn tiếp theo.</string>
+    <string name="btn_back">Quay lại</string>
+    <string name="btn_open_settings">Mở Cài đặt</string>
+    <string name="world_compare_shortcut">So sánh quốc gia</string>
+
+    <!-- Phase 2-5 Expanded Features & UI Strings -->
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="settings_auspicious_title">Hiển thị Giờ Hoàng Đạo</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="settings_auspicious_desc">Chỉ hiển thị thông tin tham khảo văn hóa trong Chi tiết ngày</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="settings_secondary_cal_label">Lịch phụ truyền thống</string>
+    <string name="sec_cal_none">Tự động</string>
+    <string name="sec_cal_hijri">Hồi lịch</string>
+    <string name="sec_cal_hebrew">Do Thái</string>
+    <string name="sec_cal_chinese">Âm (CN)</string>
+    <string name="sec_cal_japanese">Niên hiệu</string>
+    <string name="sec_cal_thai">Phật lịch</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="cal_hoang_dao_good">Ngày Hoàng Đạo · Giờ tốt (tham khảo văn hóa)</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="cal_hoang_dao_normal">Giờ Hoàng Đạo trong ngày (tham khảo văn hóa)</string>
+    <string name="event_form_title">GHI MỐC SỰ KIỆN</string>
+    <string name="event_type_label">Mẫu sự kiện</string>
+    <string name="event_type_birthday">Sinh nhật</string>
+    <string name="event_type_wedding">Ngày cưới</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="event_type_lunar_memorial">Ngày giỗ (Âm)</string>
+    <string name="event_type_dating">Kỷ niệm yêu</string>
+    <string name="event_type_retirement">Nghỉ hưu</string>
+    <string name="event_type_contract">Hợp đồng</string>
+    <string name="event_type_debt">Trả nợ / Hẹn</string>
+    <string name="event_type_graduation">Tốt nghiệp</string>
+    <string name="event_type_custom">Tùy chỉnh</string>
+    <string name="repeat_once">1 lần</string>
+    <string name="repeat_monthly">Hằng tháng</string>
+    <string name="repeat_yearly">Hằng năm</string>
+    <string name="repeat_custom">Theo ngày</string>
+    <string name="event_cal_solar">Dương lịch</string>
+    <string name="event_cal_lunar">Âm lịch (VN)</string>
+    <string name="event_day_label">Ngày</string>
+    <string name="event_month_label">Tháng</string>
+    <string name="event_year_label">Năm</string>
+    <string name="event_custom_days_hint">Lặp lại sau mỗi N ngày</string>
+    <string name="event_multi_reminders">Nhắc trước nhiều mốc</string>
+    <string name="event_rem_1mo">1 tháng</string>
+    <string name="event_rem_1wk">1 tuần</string>
+    <string name="event_rem_1d">1 ngày</string>
+    <string name="event_custom_hh">Giờ (HH)</string>
+    <string name="event_custom_mm">Phút (MM)</string>
+    <string name="event_custom_motif">Hình khắc gỗ</string>
+    <string name="event_gift_tracker">Nhật ký quà tặng</string>
+    <string name="event_gift_hint">Món quà</string>
+    <string name="event_place_hint">Địa điểm</string>
+    <string name="event_recipients_label">Email nhận thông báo</string>
+    <string name="event_attach_photo">+ Ảnh</string>
+    <string name="event_attachments_count">%1$d tệp đính kèm</string>
+    <string name="event_stamp_save">ĐÓNG DẤU LƯU</string>
+    <string name="event_err_invalid_input">Tiêu đề hoặc ngày không hợp lệ (1900–2100)</string>
+    <string name="events_undo_delete">HOÀN TÁC</string>
+    <string name="events_search_hint">Tìm kỷ niệm, ghi chú, quà tặng...</string>
+    <string name="events_filter_all">TẤT CẢ</string>
+    <string name="events_filter_upcoming">SẮP TỚI</string>
+    <string name="events_filter_past">ĐÃ QUA</string>
+    <string name="events_month_all">TH: TẤT CẢ</string>
+    <string name="events_all_types">MỌI LOẠI</string>
+    <string name="event_badge_lunar">ÂM LỊCH</string>
+    <string name="event_badge_solar">DƯƠNG LỊCH</string>
+    <string name="events_gifts_logged">Đã lưu %1$d món quà</string>
+    <string name="cal_tap_switch_world">Nhấn để đổi lịch quốc gia khác</string>
+    <string name="cal_mode_day">Ngày</string>
+    <string name="cal_mode_month">Tháng</string>
+    <string name="cal_mode_year">Năm</string>
+    <string name="cal_month_header">%1$s · %2$d</string>
+    <string name="cal_btn_add_event">Sự kiện</string>
+    <string name="cal_year_header">NĂM %1$d</string>
+    <string name="cal_month_days">%1$d ngày</string>
+    <string name="cal_month_holidays">%1$d LỄ</string>
+    <string name="cal_jump_title">CHỌN NĂM &amp; THÁNG (1900–2100)</string>
+    <string name="cal_jump_month_chip">T%1$d</string>
+    <string name="cal_cancel">Hủy</string>
+    <string name="cal_go">Mở tháng</string>
+    <string name="world_title">LỊCH THẾ GIỚI</string>
+    <string name="world_subtitle">Tìm bất kỳ quốc gia nào để xem ngày lễ, cuối tuần và múi giờ.</string>
+    <string name="world_search_hint">Tìm quốc gia (UK, France, Japan, USA...)</string>
+    <string name="world_week_info">Đầu tuần: %1$s · Cuối tuần: %2$s</string>
+    <string name="world_good_call_yes">Giờ đẹp để liên lạc</string>
+    <string name="world_good_call_late">Đang đêm / ngoài giờ</string>
+    <string name="world_bridge_label">Gợi ý nghỉ nối dài</string>
+    <string name="world_open_country">Mở lịch %1$s</string>
+    <string name="world_holidays_header">NGÀY LỄ %1$s · %2$d</string>
+    <string name="world_loading">Đang tải...</string>
+    <string name="world_offline">Dữ liệu ngoại tuyến</string>
+    <string name="world_empty_holidays">Chưa có dữ liệu ngày lễ cho %1$s năm %2$d.</string>
+    <string name="world_filter_all">TẤT CẢ</string>
+    <string name="world_filter_public">NGHỈ LỄ</string>
+    <string name="world_filter_observance">KỶ NIỆM</string>
+    <string name="world_tag_public">NGHỈ LỄ</string>
+    <string name="world_tag_bank">NGÂN HÀNG</string>
+    <string name="world_tag_lunar">ÂM LỊCH</string>
+    <string name="world_tag_observance">KỶ NIỆM</string>
+    <string name="health_title">Kiểm tra độ ổn định nhắc nhở</string>
+    <string name="health_subtitle">Đảm bảo chuông báo và email không bị tắt khi khóa màn hình hoặc khởi động lại.</string>
+    <string name="health_battery_unrestricted">Miễn giới hạn pin nền</string>
+    <string name="health_recheck">Kiểm tra lại</string>
+    <string name="health_oem_guide_title">Hướng dẫn máy %1$s</string>
+    <string name="health_oem_guide_body">Trên thiết bị %1$s, hãy bật Tự khởi chạy (Auto-start) và chọn Pin Không hạn chế để báo thức luôn nổ đúng giờ.</string>
+    <string name="health_btn_whitelist_battery">Tắt tối ưu hóa pin cho Mốc</string>
+    <string name="health_btn_oem_autostart">Mở cài đặt Tự khởi chạy</string>
+    <string name="health_fallback_title">Kênh dự phòng qua Email</string>
+    <string name="health_fallback_hours">Tự động gửi email dự phòng nếu thông báo đẩy không được xác nhận sau %1$d giờ.</string>
+    <string name="health_btn_test_push">Thử thông báo ngay</string>
+    <string name="health_btn_test_email">Thử gửi Email</string>
+    <string name="health_test_notif_title">Kiểm tra thông báo Mốc thành công</string>
+    <string name="health_test_notif_body">Chuông báo chính xác và kênh thông báo đã sẵn sàng.</string>
+    <string name="lock_title">Mở khóa Mốc</string>
+    <string name="lock_enter_pin">Nhập mã PIN</string>
+    <string name="lock_wrong_pin">Sai mã PIN</string>
+    <string name="lock_unlock">Mở khóa</string>
+    <string name="lock_biometric">Dùng vân tay / sinh trắc</string>
+    <string name="lock_enable_label">Bật khóa PIN / Sinh trắc học</string>
+    <string name="lock_set_pin_hint">Mã PIN mới (4–8 số)</string>
+    <string name="counters_empty">Thêm bộ đếm ngày riêng: Ngày bên nhau, Nghỉ hưu, Chuyến đi...</string>
+    <string name="counters_up">ĐÃ QUA</string>
+    <string name="counters_down">CÒN LẠI</string>
+    <string name="counters_milestone_hit">HÔM NAY LÀ NGÀY THỨ %1$d!</string>
+    <string name="counters_next_milestone">Mốc tròn tiếp theo: Ngày %1$d (còn %2$d ngày)</string>
+    <string name="counters_pin_widget">Ghim lên Widget</string>
+    <string name="counters_title_hint">Tiêu đề</string>
+    <string name="counters_milestones_hint">Mốc tròn (cách nhau dấu phẩy)</string>
+    <string name="compare_include_home">Luôn kèm quốc gia nhà</string>
+    <string name="compare_save_preset">Lưu nhóm</string>
+    <string name="compare_only_notable">Chỉ hiện ngày nghỉ &amp; cuối tuần</string>
+    <string name="compare_all_off">CÙNG NGHỈ</string>
+    <string name="compare_differ">KHÁC NHAU</string>
+    <string name="compare_status_off">NGHỈ</string>
+    <string name="compare_status_work">LÀM</string>
+    <string name="tools_converter_title">Đổi ngày Âm ↔ Dương</string>
+    <string name="tools_lunar_to_solar">Âm lịch → Dương lịch</string>
+    <string name="tools_solar_to_lunar">Dương lịch → Âm lịch</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="tools_leap_month">Tháng nhuận</string>
+    <string name="tools_math_title">Tính khoảng cách &amp; Cộng ngày</string>
+    <string name="tools_date_a">Từ ngày (YYYY-MM-DD)</string>
+    <string name="tools_date_b">Đến ngày (YYYY-MM-DD)</string>
+    <string name="tools_diff_result">Chênh lệch</string>
+    <string name="tools_diff_value">%1$d ngày (%2$d tuần %3$d ngày)</string>
+    <string name="tools_offset_days">Cộng / Trừ ngày (+/-)</string>
+    <string name="tools_add_result">Kết quả</string>
+    <!-- REVIEW: verify cultural/lunar phrasing -->
+    <string name="tools_birth_title">Tra cứu Tuổi · Cung · Mệnh</string>
+    <string name="tools_birth_summary">Tuổi: %1$d · %2$s · %3$s · %4$s</string>
+    <string name="tools_tz_title">Chuyển đổi Múi giờ Quốc tế</string>
+    <string name="tools_hour_hint">Giờ nguồn (0–23)</string>
+    <string name="tools_invalid_date">Ngày không hợp lệ</string>
+    <string name="letters_empty">Hãy viết một lá thư niêm phong gửi tới tương lai.</string>
+    <string name="letters_open_on">Mở vào ngày</string>
+    <string name="letters_opened">ĐÃ MỞ</string>
+    <string name="letters_sealed">NIÊM PHONG</string>
+    <string name="letters_ready_to_open">Đã đến ngày mở niêm phong!</string>
+    <string name="letters_locked_until">Niêm phong đến %1$s</string>
+    <string name="letters_btn_unseal">Phá dấu sáp &amp; Đọc</string>
+    <string name="letters_recipient_hint">Người nhận</string>
+    <string name="letters_body_hint">Nội dung lá thư...</string>
+    <string name="letters_seal_btn">NIÊM PHONG THƯ</string>
+    <string name="habits_new_hint">Thói quen mới</string>
+    <string name="focus_running">ĐANG TẬP TRUNG</string>
+    <string name="focus_ready">SẴN SÀNG</string>
+    <string name="focus_start">BẮT ĐẦU</string>
+    <string name="focus_pause">TẠM DỪNG</string>
+    <string name="focus_reset">Đặt lại</string>
+    <string name="notes_editor_hint">Ghi chú tờ lịch...</string>
+    <string name="notes_link_hint">Liên kết đính kèm (https://...)</string>
+    <string name="notes_record_voice">Ghi âm</string>
+    <string name="notes_stop_voice">Dừng ghi âm</string>
+    <string name="notes_play_voice">Nghe ghi âm</string>
+    <string name="notes_save_btn">LƯU VÀO TRANG</string>
+    <string name="notes_archive_title">Lưu trữ ghi chú các ngày</string>
+    <string name="soundscape_volume">Âm lượng: %1$d%%</string>
+    <string name="soundscape_off">Tắt âm nền</string>
+    <string name="soundscape_rain">Mưa rơi ngoài khung cửa</string>
+    <string name="soundscape_typewriter">Phòng đánh máy cổ</string>
+    <string name="soundscape_vinyl">Đĩa than ấm áp</string>
+    <string name="soundscape_crickets">Đêm hè tiếng dế</string>
+    <string name="backup_export_sec">Xuất file &amp; Sao lưu mã hóa</string>
+    <string name="backup_passphrase_hint">Mật khẩu AES-256 (tùy chọn)</string>
+    <string name="backup_restore_json">Khôi phục JSON</string>
+    <string name="backup_import_ics">Nhập file .ics</string>
+    <string name="backup_bulk_import_sec">Nhập hàng loạt sự kiện</string>
+    <string name="backup_import_contacts">Từ Danh bạ</string>
+    <string name="backup_import_gcal">Lịch trên máy</string>
+    <string name="backup_paste_hint">Dán văn bản tự nhận diện ngày (VD: 15/08 Sinh nhật Mẹ)</string>
+    <string name="backup_paste_btn">Quét ngày &amp; Nhập từ văn bản</string>
+    <string name="backup_status_exported">Đã xuất (%1$s) thành công</string>
+    <string name="backup_status_restored">Đã khôi phục %1$d mục</string>
+    <string name="backup_status_imported">Đã nhập %1$d sự kiện</string>
+    <string name="backup_status_pin_saved">Đã lưu mã PIN khóa ứng dụng</string>
+    <string name="backup_status_failed">Lỗi: %1$s</string>
+</resources>
