@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared_sheets" path="shared_sheets/" />
+    <files-path name="moc_backups" path="moc_backups/" />
+</paths>
