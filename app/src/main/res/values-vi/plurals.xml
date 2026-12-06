@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="saved_events_count">
+        <item quantity="other">%d sự kiện đã lưu</item>
+    </plurals>
+    <plurals name="days_remaining">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+</resources>
