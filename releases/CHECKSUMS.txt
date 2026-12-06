@@ -1,0 +1,7 @@
+Moc-v2.0.0-release.apk
+Version: 2.0.0 (versionCode 3)
+Size: 4603941 bytes
+SHA256: B1C201AE5C991A5FA87958B1496105D612E8FF5F849F24CE1E67E2723203341E
+Signing Certificate DN: CN=Moc Calendar, OU=Mobile, O=Moc Studio, L=Hanoi, C=VN
+Signing Certificate SHA-256: a85ae1b48359ab5da0e2477fa33c2c8428cece3d77bc11f3036810474c5477ca
+
