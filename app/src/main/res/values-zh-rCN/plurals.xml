@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="saved_events_count">
+        <item quantity="other">已保存 %d 个重要日子</item>
+    </plurals>
+    <plurals name="days_remaining">
+        <item quantity="other">%d 天</item>
+    </plurals>
+</resources>
